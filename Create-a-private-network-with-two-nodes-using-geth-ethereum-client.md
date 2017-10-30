@@ -1,0 +1,1 @@
+Launch two EC2 instances
